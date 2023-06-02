@@ -1,7 +1,7 @@
 # Commit 컨벤션
 ## 메시지 구조
 ```
-type(옵션): Subject  // -> 제목
+이모지 type(옵션): Subject  // -> 제목
 (한 줄을 띄워 분리합니다.)
 body(옵션) //  -> 본문 
 ```
@@ -32,9 +32,9 @@ body(옵션) //  -> 본문
 5. 첫 글자는 대문자로 작성합니다.
 ```
 예시 1) 옵션 포함
-Feat(pagination): router랑 연결 기능 추가
+✨Feat(pagination): router랑 연결 기능 추가
 예시 2) 옵션 미포함
-Remove: NavStyle 파일 삭제
+🔥Remove: NavStyle 파일 삭제
 ```
 
 
