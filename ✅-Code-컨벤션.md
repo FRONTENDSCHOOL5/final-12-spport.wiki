@@ -29,6 +29,7 @@
 ESLint는 자바스크립트에서 문법적 에러를 표시해주는 도구입니다. 저희 팀은 배워가는 과정이기에 에어비앤비보다 조금 더 간편하게 구성되어 있는 네이버 스타일 가이드를 따르겠습니다.
 
 프로젝트의 .eslintrc 는 아래와 같이 통일합니다.
+```
 
 {
 	"extends": ["react-app", "react-app/jest", "naver" "prettier"],
@@ -38,6 +39,7 @@ ESLint는 자바스크립트에서 문법적 에러를 표시해주는 도구입
         	"no-unused-expression": false
 	}
 }
+```
 extends 부분에는 확장 설정을 넣어줍니다. naver사의 코딩 스타일을 따르며 prettier을 반영하도록 설정했습니다.
 rules에는 extends와 plugins에 대한 세부 설정을 변경하는 코드를 넣을 수 있습니다.. 값을 0으로 주면 에러 검출을 하지 않고, 1로 주면 경고, 2로 주면 에러를 표시합니다.
 
